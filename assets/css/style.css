@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf4ff;
+}
+header {
+    background: #1565c0;
+    padding: 18px 30px;
+}
+.navbar {
+    width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar h2 {
+    color: white;
+}
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+.navbar nav a:hover {
+    color: #bbdefb;
+}
+.banner {
+    background: #1976d2;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+.banner h1 {
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+.banner p {
+    font-size: 16px;
+}
+.search-box {
+    width: 600px;
+    margin: 30px auto 0;
+    display: flex;
+    gap: 10px;
+}
+.search-box input,.search-box select {
+    padding: 12px;
+    border: 1px solid #b5d5f5;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.container {
+    width: 600px;
+    margin: 25px auto 35px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #b5d5f5;
+}
+.container h1 {
+    text-align: center;
+    color: #1565c0;
+}
+.subtitle {
+    text-align: center;
+    color: gray;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #23466b;
+}
+input,textarea,select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #b5d5f5;
+    border-radius: 6px;
+    font-size: 15px;
+}
+input:hover,textarea:hover,select:hover{
+    outline: none;
+    border-color: #1976d2;
+}
+textarea {
+    height: 80px;
+}
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background: #0d47a1;
+}
+.container h2 {
+    color: #1565c0;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+.task {
+    background: #f2f8ff;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 5px solid #1976d2;
+    border-radius: 7px;
+}
+.task h3 {
+    color: #1565c0;
+    margin-bottom: 8px;
+}
+.task p {
+    margin: 6px 0;
+    color: #444;
+}
+.editBtn {
+    background: #1976d2;
+    padding: 9px;
+    margin-top: 10px;
+    width: auto;
+    margin-right: 8px;
+}
+.deleteBtn {
+    background: #e53935;
+    padding: 9px;
+    margin-top: 10px;
+    width: auto;
+}
+.deleteBtn:hover {
+    background: #b71c1c;
+}
+footer {
+    background: #1565c0;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management System</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <h2>TaskManager</h2>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#taskForm">Add Task</a>
+                <a href="#taskListHeading">My Tasks</a>
+            </nav>
+        </div>
+    </header>
+    <div class="banner">
+        <h1>Welcome to Task Management System</h1>
+        <p>Organize your work and manage your daily tasks easily.</p>
+    </div>
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search Task">
+        <select id="filter">
+            <option value="all">All Tasks</option>
+            <option value="Low">Low Priority</option>
+            <option value="Medium">Medium Priority</option>
+            <option value="High">High Priority</option>
+        </select>
+    </div>
+    <div class="container">
+        <h1>Add Your Task</h1>
+        <p class="subtitle">
+            Enter your task details below
+        </p>
+        <form id="taskForm">
+            <label>Task Title</label>
+            <input type="text" id="title"placeholder="Enter task title" required>
+            <label>Description</label>
+            <textarea id="description"placeholder="Enter task description" required></textarea>
+            <label>Due Date</label>
+            <input type="date" id="date" required>
+            <label>Priority</label>
+            <select id="priority">
+                <option value="">Enter your priority</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+            <button type="submit" id="submitBtn">
+                Add Task
+            </button>
+        </form>
+        <h2 id="taskListHeading">My Tasks</h2>
+        <div id="taskList"></div>
+    </div>
+    <footer>
+        <p>© 2026 TaskManager | Manage Your Daily Tasks</p>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+
+</body>
+</html>
